@@ -1,0 +1,6 @@
+{
+  "name": "icant-independent-store",
+  "version": "3.0.0",
+  "private": true,
+  "description": "ICANT em modo estático independente, sem Blob e sem banco externo"
+}

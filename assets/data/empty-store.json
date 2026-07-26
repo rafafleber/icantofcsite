@@ -1,0 +1,21 @@
+{
+  "ok": true,
+  "settings": {
+    "storeName": "ICANT",
+    "slogan": "CANT? MAKE IT CAN.",
+    "logoImage": "/assets/img/icant-logo.png",
+    "colors": {"background":"#000000","surface":"#ffffff","text":"#111111","inverse":"#ffffff","muted":"#777777","accent":"#000000","card":"#f3f3f3"},
+    "typography": {"fontFamily":"Arial, Helvetica, sans-serif","baseSize":15},
+    "contact": {"whatsapp":"","email":"","instagram":"icant.store_ofc","address":"Brasil"},
+    "hero": {"enabled":true,"title":"ICANT","subtitle":"CANT? MAKE IT CAN.","buttonText":"SHOP NOW","buttonLink":"/?view=shop","image":"/assets/img/hero.svg","overlay":25,"heightDesktop":520,"heightMobile":420},
+    "benefits": [{"id":"b1","icon":"▱","text":"FRETE GRÁTIS ACIMA DE R$ 299,99"},{"id":"b2","icon":"◷","text":"ENVIO PARA TODO O BRASIL"},{"id":"b3","icon":"↻","text":"TROCAS DISPONÍVEIS"}],
+    "navigation": [{"id":"n1","label":"HOME","url":"/"},{"id":"n2","label":"SHOP","url":"/?view=shop"},{"id":"n3","label":"DROPS","url":"/?view=drops"},{"id":"n4","label":"OUTFITS","url":"/?view=outfits"},{"id":"n5","label":"SOBRE","url":"/?page=sobre"}],
+    "homeSections": [{"id":"launches","type":"products","title":"LANÇAMENTOS","source":"new","limit":5,"enabled":true,"order":1},{"id":"bestsellers","type":"products","title":"MAIS VENDIDOS","source":"bestseller","limit":5,"enabled":true,"order":2}],
+    "commerce": {"freeShippingAt":299.99,"defaultShipping":30,"blockOutOfStock":true,"allowCoupons":true,"preparationDays":2,"shippingRules":[{"region":"MG","label":"Entrega em Minas Gerais","price":19.9,"minDays":2,"maxDays":5},{"region":"SE","label":"Sudeste","price":24.9,"minDays":3,"maxDays":7},{"region":"BR","label":"Demais regiões","price":34.9,"minDays":5,"maxDays":12}]},
+    "promoBar": {"enabled":false,"text":"NOVO DROP EM BREVE"},
+    "popup": {"enabled":false},
+    "maintenance": {"enabled":false,"message":"Loja em manutenção. Voltamos em breve."},
+    "seo": {"title":"ICANT — Official Store","description":"Streetwear, drops e outfits ICANT."}
+  },
+  "products": [], "categories": [], "pages": [], "drops": [], "outfits": [], "testimonials": [], "coupons": [], "reviews": [], "mediaBlocks": [], "buttons": []
+}
